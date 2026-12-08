@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ethnic-wear-export-guide.onrender.com/sitemap.xml
